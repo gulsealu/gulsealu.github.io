@@ -72,6 +72,15 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
   ve öğrenci dışındaki kişilerin adları görünüyorsa o kısım kırpılır.
 - Kazanç içeren bölümün altında "kazanç kişiden kişiye değişir" notu her zaman kalır.
 
+## Yayın
+- Canlı site: https://gulsealu.github.io (GitHub Pages, ücretsiz)
+- GitHub deposu: https://github.com/gulsealu/gulsealu.github.io (herkese açık)
+- GitHub aracı: `~/.local/bin/gh` (gulsealu hesabına bağlı)
+- Güncellemeyi yayına almak: değişiklikleri kaydet (`git add -A && git commit`), sonra `git push`.
+  GitHub Pages 1-2 dakika içinde siteyi yeniler. Sonra canlı siteyi telefon ve bilgisayarda kontrol et.
+- Yayına almadan önce yeni görsellerde konum bilgisi (GPS) olup olmadığına bak; varsa sil.
+- Orijinal iPhone fotoğrafları (HEIC) ve `.claude/` klasörü `.gitignore` ile yayın dışında tutulur.
+
 ## Kurallar
 - Öğrenci sonuçları için gerçek isim ya da kazanç rakamı uydurma.
 - Ek kütüphane ya da kurulum gerektiren araç ekleme; site düz HTML, CSS ve JS olarak kalsın.
