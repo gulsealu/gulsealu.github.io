@@ -101,7 +101,9 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Tamamlandı: site, GitHub yayını, aipoweracademy.co alan adı, HTTPS, gulay@aipoweracademy.co e-postası.
 - Sıradaki dersler (plana göre): çalışan iletişim formu, ödeme, e-ticaret, yasal sayfalar, SEO
   (SEO'da önce Google Search Console + site haritası + arama görünümü yapılacak), markaya teslim.
-- Bekleyenler: Shopier linki (Gülay verecek), Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
+- Shopier bağlandı: satın alma düğmeleri https://www.shopier.com/gulayalu/50956937 ürün sayfasına gider
+  (ürün: "AI POWER ACADEMY ERİŞİM + SINIRSIZ KURUCU MENTÖRLÜĞÜ", 20.000 TL). İletişim formu istenmiyor.
+- Bekleyen: Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
 
 ## Kurallar
 - Öğrenci sonuçları için gerçek isim ya da kazanç rakamı uydurma.

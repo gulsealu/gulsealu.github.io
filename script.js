@@ -5,7 +5,9 @@
 const AYARLAR = {
   whatsappNumara: "905073160350",
   whatsappMesaj: "Merhaba Gülay, AI Power Academy hakkında bilgi almak istiyorum.",
-  shopierLink: "", // Boşken satın alma düğmeleri WhatsApp'a gider
+  // AI Power Academy ürün sayfası (mağaza: https://www.shopier.com/gulayalu)
+  // Boş bırakılırsa satın alma düğmeleri WhatsApp'a gider
+  shopierLink: "https://www.shopier.com/gulayalu/50956937",
 };
 
 // WhatsApp düğmelerini bağla
