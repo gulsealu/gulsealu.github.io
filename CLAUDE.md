@@ -108,6 +108,12 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
   (ürün: "AI POWER ACADEMY ERİŞİM + SINIRSIZ KURUCU MENTÖRLÜĞÜ", 20.000 TL). İletişim formu istenmiyor.
 - Bekleyen: Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
 
+## SEO
+- Başlık: "Gülay Alu | AI Power Academy – Yapay Zekâ ile Para Kazanmayı Öğren"; açıklama 160 karakteri geçmemeli.
+- `og-image.jpg` (1200x630, paylaşım önizlemesi), `favicon.svg` ve `apple-touch-icon.png` (site simgesi).
+- index.html'de JSON-LD yapılandırılmış bilgi (WebSite, Person: Gülay Alu, EducationalOrganization: AI Power Academy).
+- `sitemap.xml` ve `robots.txt` var. Yeni sayfa eklenirse sitemap.xml'e de ekle ve `lastmod` tarihini güncelle.
+
 ## Satış ve iade
 - Satışlar Gülay'ın kendi adına, Shopier üzerinden yapılır.
 - Dijital ürün: eğitime erişim açıldıktan sonra **iade yoktur**. Bu bilgi SSS'de, alt bilgide ve gizlilik sayfasında yazar.
