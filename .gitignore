@@ -1,0 +1,7 @@
+# Mac'in gizli dosyaları
+.DS_Store
+# Orijinal iPhone fotoğrafı (konum bilgisi içerir, sitede gulay.jpg kullanılıyor)
+*.HEIC
+*.heic
+# Claude ayarları
+.claude/

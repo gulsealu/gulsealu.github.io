@@ -1,0 +1,77 @@
+# Gülay Alu — Kişisel Marka Sitesi
+
+Bu klasör Gülay Alu'nun kişisel marka web sitesidir. Site, Gülay'ın kurucusu olduğu
+**AI Power Academy**'yi, eğitim içeriklerini ve hizmetlerini tanıtır.
+
+## Site sahibi hakkında
+- Her adımı kısa, sade Türkçe ile anlat; teknik bilgi varsayma.
+- Yabancı bir terim geçtiğinde ilk seferde bir cümleyle açıkla.
+- Bir şeyi değiştirmeden önce ne yapacağını, sonra ne yaptığını söyle.
+- Şifre, kart ve hesap bilgilerini asla sen yazma.
+
+## Marka
+- **Kim için:** Sıfırdan başlayan, yapay zekâyla para kazanmayı öğrenmek isteyen kadınlar.
+- **Renkler:** Bordo, siyah ve beyaz ağırlıklı.
+  - Bordo: `#7A1C2C` (koyu bordo `#4E0F1A`)
+  - Siyah: `#0F0C0C`
+  - Beyaz / krem: `#FAF6F1`
+- **Yazı tipleri:** Başlıklar `Fraunces` (havalı, karakterli serif), metinler `Manrope` (okunaklı).
+  İkisi de Türkçe karakterleri (ğ, ş, ı, İ) destekler.
+- **Ne olmasın:** Klasik yapay zekâ siteleri gibi olmasın. Mor-mavi geçişler, neon ışıklar,
+  robot / beyin görselleri, "fütüristik" süsler kullanma. Sade, şık, dergi havasında kalsın.
+- **Ses tonu:** Samimi, cesaret veren, abartısız. "Sen" diye hitap et.
+
+## Akademi bilgileri (sitede bu şekilde geçmeli)
+- "Türkiye'nin en büyük yapay zekâ ve dijital danışmanlık akademisi"
+- 2.500'ü aşkın öğrenci, bu sayı her gün artıyor
+- Türkiye'nin en fazla öğrenci başarısına sahip tek akademisi
+- **Tek eğitim, tek çatı:** Ayrı ayrı paketler yok. "Başlangıç eğitimi" gibi ayrı bir eğitim YOK.
+  AI Power Academy tek eğitimdir; farklı farklı eğitimler onun içindedir.
+- Diğer hizmet: Birebir Danışmanlık (WhatsApp'tan bilgi alınır)
+- Sınırsız erişim, ömür boyu erişim, aylık abonelik yok: "Bir kere al, sınırsız aramızda ol"
+- Akademinin içinde "Öğrenci AI çalışmaları" var
+- **Komisyonlu akademi satış hakkı:** Bir kere al, sınırsız sat. Dahil edilen her kişiden %80 komisyon.
+
+## Zorunlu öğeler
+- Sağ altta her sayfada görünen **WhatsApp düğmesi**.
+- Satın alma düğmeleri **Shopier** linkine gider.
+- WhatsApp numarası ve Shopier linki tek yerde durur: `script.js` dosyasının en üstündeki
+  `AYARLAR` bölümü. Değiştirmek için sadece orayı düzenle.
+
+## Dosyalar
+- `index.html` — sayfanın içeriği (bölümler: giriş, ben kimim, akademi, eğitimler,
+  nasıl ilerliyoruz, öğrenci sonuçları, sık sorulanlar, iletişim)
+- `style.css` — renkler, yazı tipleri, yerleşim
+- `script.js` — WhatsApp / Shopier linkleri ve menü
+- `gulay.jpg` — Gülay'ın fotoğrafı (Ben Kimim bölümü)
+- `egitimler/` — Skool'daki eğitim kapak görselleri (Akademinin İçinde galerisi)
+
+## Eğitim listesi
+- Kaynak: Skool → AI POWER ACADEMY → Classroom. Sadece yayında ve üyelere açık olan eğitimler sitede yer alır.
+  Taslaklar (POWER 1-7, Arapça / Almanca sürümler, gizli olanlar) sitede yer almaz.
+- Kasım 2026 itibarıyla 57 yayında eğitim var. Sayı değişirse "Akademinin İçinde" bölümündeki
+  başlığı, kategori sayılarını ve eğitim kartındaki "57 eğitimin tamamı" yazısını birlikte güncelle.
+
+## Mobil uyum (her güncellemede zorunlu)
+Site ziyaretçilerinin çoğu telefondan gelir. Bu yüzden site her zaman mobil uyumlu kalmalı.
+Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
+- Yeni eklenen her bölüm telefonda (375 px genişlik), tablette (768 px) ve bilgisayarda düzgün görünmeli.
+- Sayfa yana kaymamalı. Hiçbir öğe ekrandan taşmamalı.
+- Yazılar telefonda rahat okunmalı. Metin en az 16 px olmalı.
+- Düğmeler parmakla kolayca basılacak büyüklükte olmalı (en az 44 px yüksekliğinde).
+- WhatsApp düğmesi telefonda içeriğin üstünü kapatmamalı ve her zaman görünmeli.
+- Telefonda üst menü, açılır menü (☰) olarak çalışmalı.
+- Değişiklikten sonra telefon görünümünü tarayıcıda açıp kontrol et. Ne gördüğünü Gülay'a kısaca söyle.
+- Bir sorun görürsen, işi bitti saymadan önce düzelt.
+
+## Öğrenci yorumları
+- Yorumlar yalnızca Gülay'ın gönderdiği gerçek öğrenci mesajlarından alınır. İsim ya da rakam asla uydurulmaz.
+- Sitede öğrenci mesajlarının **ekran görüntüleri** kullanılır. Gülay, öğrencilerin hepsinden izin aldı.
+- Görseller `ogrenciler/` klasöründe durur (`sonuc-01.jpg` ...), 820 px genişliğe küçültülür.
+- Eklemeden önce her görüntüye bakılır. Dekont, IBAN, TC kimlik, telefon, e-posta, müşteri bilgisi
+  ve öğrenci dışındaki kişilerin adları görünüyorsa o kısım kırpılır.
+- Kazanç içeren bölümün altında "kazanç kişiden kişiye değişir" notu her zaman kalır.
+
+## Kurallar
+- Öğrenci sonuçları için gerçek isim ya da kazanç rakamı uydurma.
+- Ek kütüphane ya da kurulum gerektiren araç ekleme; site düz HTML, CSS ve JS olarak kalsın.
