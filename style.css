@@ -255,6 +255,11 @@ details p { margin-top: .8rem; color: #3A3333; }
 .cta h2 em { color: var(--beyaz); opacity: .85; }
 .cta .lead { color: rgba(250, 246, 241, .85); margin: 0 auto; }
 
+.cta-mail { margin-top: 1.8rem; color: rgba(250, 246, 241, .85); font-size: 1rem; }
+.cta-mail a { color: var(--beyaz); font-weight: 700; border-bottom: 1.5px solid rgba(250, 246, 241, .5); display: inline-block; padding: 12px 0 6px; overflow-wrap: anywhere; }
+.cta-mail a:hover { border-bottom-color: var(--beyaz); }
+.footer-mail { color: var(--beyaz); font-weight: 600; padding: 12px 0; }
+.footer-mail:hover { color: #D9727F; }
 .footer { background: var(--siyah); color: #BDB3B3; padding: 32px 0; font-size: .92rem; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 .footer .logo { color: var(--beyaz); font-size: 1.3rem; }
