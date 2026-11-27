@@ -102,8 +102,8 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 
 ## Kaldığımız yer ve sıradaki adımlar (28 Kasım 2026)
 - Tamamlandı: site, GitHub yayını, aipoweracademy.co alan adı, HTTPS, gulay@aipoweracademy.co e-postası.
-- Sıradaki dersler (plana göre): çalışan iletişim formu, ödeme, e-ticaret, yasal sayfalar, SEO
-  (SEO'da önce Google Search Console + site haritası + arama görünümü yapılacak), markaya teslim.
+- Tamamlandı ayrıca: Shopier bağlantısı, KVKK ve gizlilik sayfaları, SEO temeli ve Search Console.
+- Sıradaki ders (plana göre): markaya teslim.
 - Shopier bağlandı: satın alma düğmeleri https://www.shopier.com/gulayalu/50956937 ürün sayfasına gider
   (ürün: "AI POWER ACADEMY ERİŞİM + SINIRSIZ KURUCU MENTÖRLÜĞÜ", 20.000 TL). İletişim formu istenmiyor.
 - Bekleyen: Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
@@ -113,6 +113,10 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - `og-image.jpg` (1200x630, paylaşım önizlemesi), `favicon.svg` ve `apple-touch-icon.png` (site simgesi).
 - index.html'de JSON-LD yapılandırılmış bilgi (WebSite, Person: Gülay Alu, EducationalOrganization: AI Power Academy).
 - `sitemap.xml` ve `robots.txt` var. Yeni sayfa eklenirse sitemap.xml'e de ekle ve `lastmod` tarihini güncelle.
+- Google Search Console: "aipoweracademy.co" alan adı mülkü doğrulandı (28 Kasım 2026), site haritası gönderildi,
+  ana sayfa için dizine ekleme istendi. Doğrulama Turhost'taki `google-site-verification=...` TXT kaydıyla yapılır; bu kaydı SİLME.
+- SEO'da sonraki adımlar: birkaç hafta sonra Search Console'da hangi aramalarla bulunduğuna bak; Google İşletme profili;
+  Instagram/YouTube profillerine site linkini ekle.
 
 ## Satış ve iade
 - Satışlar Gülay'ın kendi adına, Shopier üzerinden yapılır.
