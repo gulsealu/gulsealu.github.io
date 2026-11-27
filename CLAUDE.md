@@ -87,12 +87,20 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - İsim sunucuları `dns1/dns2.turhost.com`. DNS yayıldı.
 - HTTPS açık (Let's Encrypt sertifikası, GitHub otomatik yeniler). http ve www adresleri https://aipoweracademy.co'ya yönlenir.
 - GitHub Pages'te özel alan adı `aipoweracademy.co` olarak ayarlı (depodaki `CNAME` dosyası).
-- Turhost'un hazır `mail` CNAME, `ftp` CNAME ve `MX` kayıtları duruyor; e-posta kurulurken değiştirilecek.
+
+## E-posta
+- Adres: **gulay@aipoweracademy.co** (iCloud+ Özel E-posta Alanı, "Yalnızca Siz", Gülay'ın iCloud+ planına dahil)
+- Mailler iPhone/Mac'teki Mail uygulamasına gelir. Ayar: icloud.com → iCloud+ Özellikleri → Özel E-posta Alanı.
+- Turhost DNS'teki e-posta kayıtları (değiştirme, silme):
+  - MX @ → `mx01.mail.icloud.com.` ve `mx02.mail.icloud.com.` (öncelik 10)
+  - TXT @ → `apple-domain=...` (Apple doğrulaması) ve `v=spf1 include:icloud.com ~all` (SPF)
+  - CNAME `sig1._domainkey` → `sig1.dkim.aipoweracademy.co.at.icloudmailadmin.com.` (DKIM)
+- Turhost'un hazır `mail` ve `ftp` CNAME kayıtları kullanılmıyor, zararsız.
 
 ## Kaldığımız yer ve sıradaki adımlar (28 Kasım 2026)
-- Tamamlandı: site, GitHub yayını, aipoweracademy.co alan adı, HTTPS.
-- Sıradaki ders: alan adına özel e-posta (ör. gulay@aipoweracademy.co). Turhost'taki `mail` CNAME ve `MX`
-  kayıtları seçilen e-posta hizmetine göre değiştirilecek.
+- Tamamlandı: site, GitHub yayını, aipoweracademy.co alan adı, HTTPS, gulay@aipoweracademy.co e-postası.
+- Sıradaki dersler (plana göre): çalışan iletişim formu, ödeme, e-ticaret, yasal sayfalar, SEO
+  (SEO'da önce Google Search Console + site haritası + arama görünümü yapılacak), markaya teslim.
 - Bekleyenler: Shopier linki (Gülay verecek), Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
 
 ## Kurallar
