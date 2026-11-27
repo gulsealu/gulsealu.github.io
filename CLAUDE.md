@@ -73,7 +73,7 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Kazanç içeren bölümün altında "kazanç kişiden kişiye değişir" notu her zaman kalır.
 
 ## Yayın
-- Canlı site: https://gulsealu.github.io (GitHub Pages, ücretsiz)
+- Canlı site: https://aipoweracademy.co (GitHub Pages, ücretsiz; eski adres gulsealu.github.io buraya yönlenir)
 - GitHub deposu: https://github.com/gulsealu/gulsealu.github.io (herkese açık)
 - GitHub aracı: `~/.local/bin/gh` (gulsealu hesabına bağlı)
 - Güncellemeyi yayına almak: değişiklikleri kaydet (`git add -A && git commit`), sonra `git push`.
@@ -84,17 +84,16 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 ## Alan adı
 - Alan adı: **aipoweracademy.co** (Turhost, 27 Kasım 2026'da alındı, 1 yıllık, Whois gizliliği açık)
 - Turhost DNS: 4 A kaydı (185.199.108/109/110/111.153) ve `www` CNAME → `gulsealu.github.io`
-- İsim sunucuları `dns1/dns2.turhost.com` olarak değiştirildi (27 Kasım). Yayılması 24-48 saat sürebilir.
+- İsim sunucuları `dns1/dns2.turhost.com`. DNS yayıldı.
+- HTTPS açık (Let's Encrypt sertifikası, GitHub otomatik yeniler). http ve www adresleri https://aipoweracademy.co'ya yönlenir.
 - GitHub Pages'te özel alan adı `aipoweracademy.co` olarak ayarlı (depodaki `CNAME` dosyası).
 - Turhost'un hazır `mail` CNAME, `ftp` CNAME ve `MX` kayıtları duruyor; e-posta kurulurken değiştirilecek.
 
-## Kaldığımız yer ve sıradaki adımlar (27 Kasım 2026)
-1. `dig +short aipoweracademy.co A` ile DNS'in GitHub'ı (185.199.x.x) gösterip göstermediğine bak.
-2. Gösteriyorsa: GitHub Pages sertifikası hazır olunca "Enforce HTTPS"i aç
-   (`gh api -X PUT repos/gulsealu/gulsealu.github.io/pages -F https_enforced=true`),
-   sonra https://aipoweracademy.co ve www sürümünü telefon ve bilgisayarda kontrol et.
-3. Sonraki ders: alan adına özel e-posta (ör. gulay@aipoweracademy.co).
-4. Bekleyenler: Shopier linki (Gülay verecek), Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
+## Kaldığımız yer ve sıradaki adımlar (28 Kasım 2026)
+- Tamamlandı: site, GitHub yayını, aipoweracademy.co alan adı, HTTPS.
+- Sıradaki ders: alan adına özel e-posta (ör. gulay@aipoweracademy.co). Turhost'taki `mail` CNAME ve `MX`
+  kayıtları seçilen e-posta hizmetine göre değiştirilecek.
+- Bekleyenler: Shopier linki (Gülay verecek), Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
 
 ## Kurallar
 - Öğrenci sonuçları için gerçek isim ya da kazanç rakamı uydurma.
