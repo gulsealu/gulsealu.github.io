@@ -77,6 +77,7 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - GitHub deposu: https://github.com/gulsealu/gulsealu.github.io (herkese açık)
 - GitHub aracı: `~/.local/bin/gh` (gulsealu hesabına bağlı)
 - Güncellemeyi yayına almak: değişiklikleri kaydet (`git add -A && git commit`), sonra `git push`.
+  `style.css` veya `script.js` değiştiyse index.html'deki `?v=` numarasını bir artır (tarayıcı önbelleği için).
   GitHub Pages 1-2 dakika içinde siteyi yeniler. Sonra canlı siteyi telefon ve bilgisayarda kontrol et.
 - Yayına almadan önce yeni görsellerde konum bilgisi (GPS) olup olmadığına bak; varsa sil.
 - Orijinal iPhone fotoğrafları (HEIC) ve `.claude/` klasörü `.gitignore` ile yayın dışında tutulur.
