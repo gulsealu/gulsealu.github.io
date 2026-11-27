@@ -81,6 +81,21 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Yayına almadan önce yeni görsellerde konum bilgisi (GPS) olup olmadığına bak; varsa sil.
 - Orijinal iPhone fotoğrafları (HEIC) ve `.claude/` klasörü `.gitignore` ile yayın dışında tutulur.
 
+## Alan adı
+- Alan adı: **aipoweracademy.co** (Turhost, 27 Kasım 2026'da alındı, 1 yıllık, Whois gizliliği açık)
+- Turhost DNS: 4 A kaydı (185.199.108/109/110/111.153) ve `www` CNAME → `gulsealu.github.io`
+- İsim sunucuları `dns1/dns2.turhost.com` olarak değiştirildi (27 Kasım). Yayılması 24-48 saat sürebilir.
+- GitHub Pages'te özel alan adı `aipoweracademy.co` olarak ayarlı (depodaki `CNAME` dosyası).
+- Turhost'un hazır `mail` CNAME, `ftp` CNAME ve `MX` kayıtları duruyor; e-posta kurulurken değiştirilecek.
+
+## Kaldığımız yer ve sıradaki adımlar (27 Kasım 2026)
+1. `dig +short aipoweracademy.co A` ile DNS'in GitHub'ı (185.199.x.x) gösterip göstermediğine bak.
+2. Gösteriyorsa: GitHub Pages sertifikası hazır olunca "Enforce HTTPS"i aç
+   (`gh api -X PUT repos/gulsealu/gulsealu.github.io/pages -F https_enforced=true`),
+   sonra https://aipoweracademy.co ve www sürümünü telefon ve bilgisayarda kontrol et.
+3. Sonraki ders: alan adına özel e-posta (ör. gulay@aipoweracademy.co).
+4. Bekleyenler: Shopier linki (Gülay verecek), Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
+
 ## Kurallar
 - Öğrenci sonuçları için gerçek isim ya da kazanç rakamı uydurma.
 - Ek kütüphane ya da kurulum gerektiren araç ekleme; site düz HTML, CSS ve JS olarak kalsın.
