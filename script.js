@@ -28,11 +28,13 @@ document.querySelectorAll("[data-shopier]").forEach((a) => {
 // Telefonda menüyü aç / kapat
 const nav = document.querySelector(".nav");
 const menuBtn = document.querySelector(".menu-btn");
-menuBtn.addEventListener("click", () => {
-  const acik = nav.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", acik);
-});
-document.querySelectorAll(".menu a").forEach((a) => a.addEventListener("click", () => nav.classList.remove("open")));
+if (nav && menuBtn) {
+  menuBtn.addEventListener("click", () => {
+    const acik = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", acik);
+  });
+}
+document.querySelectorAll(".menu a").forEach((a) => a.addEventListener("click", () => nav && nav.classList.remove("open")));
 
 // Öğrenci sonuçları: "Tüm Sonuçları Gör" düğmesi
 const shots = document.getElementById("shots");
@@ -61,4 +63,4 @@ if (lightbox && lightbox.showModal) {
 }
 
 // Alt bilgideki yıl
-document.getElementById("yil").textContent = new Date().getFullYear();
+document.querySelectorAll(".yil").forEach((el) => (el.textContent = new Date().getFullYear()));

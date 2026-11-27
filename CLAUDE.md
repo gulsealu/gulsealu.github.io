@@ -45,6 +45,8 @@ Bu klasör Gülay Alu'nun kişisel marka web sitesidir. Site, Gülay'ın kurucus
 - `script.js` — WhatsApp / Shopier linkleri ve menü
 - `gulay.jpg` — Gülay'ın fotoğrafı (Ben Kimim bölümü)
 - `egitimler/` — Skool'daki eğitim kapak görselleri (Akademinin İçinde galerisi)
+- `kvkk.html` — KVKK aydınlatma metni; `gizlilik.html` — gizlilik ve çerez politikası
+  (veri sorumlusu: Gülay Alu, gerçek kişi; şirket yok, istisna belgesiyle satış. Adres/vergi bilgisi sitede yer ALMAZ.)
 
 ## Eğitim listesi
 - Kaynak: Skool → AI POWER ACADEMY → Classroom. Sadece yayında ve üyelere açık olan eğitimler sitede yer alır.
@@ -105,6 +107,11 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Shopier bağlandı: satın alma düğmeleri https://www.shopier.com/gulayalu/50956937 ürün sayfasına gider
   (ürün: "AI POWER ACADEMY ERİŞİM + SINIRSIZ KURUCU MENTÖRLÜĞÜ", 20.000 TL). İletişim formu istenmiyor.
 - Bekleyen: Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
+
+## Satış ve iade
+- Satışlar Gülay'ın kendi adına, Shopier üzerinden yapılır.
+- Dijital ürün: eğitime erişim açıldıktan sonra **iade yoktur**. Bu bilgi SSS'de, alt bilgide ve gizlilik sayfasında yazar.
+- Sitede çerez veya takip aracı (Analytics, Pixel) yok. Eklenirse gizlilik sayfası ve çerez onayı güncellenmeli.
 
 ## Kurallar
 - Öğrenci sonuçları için gerçek isim ya da kazanç rakamı uydurma.
