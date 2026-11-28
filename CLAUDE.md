@@ -103,7 +103,9 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 ## Kaldığımız yer ve sıradaki adımlar (28 Kasım 2026)
 - Tamamlandı: site, GitHub yayını, aipoweracademy.co alan adı, HTTPS, gulay@aipoweracademy.co e-postası.
 - Tamamlandı ayrıca: Shopier bağlantısı, KVKK ve gizlilik sayfaları, SEO temeli ve Search Console.
-- Sıradaki ders (plana göre): markaya teslim.
+- Teslim tamamlandı (28 Kasım 2026): "aipoweracademy.co — Site Teslim Belgesi" Claude Yapıtlar'da duruyor
+  (hesaplar, giderler, silinmeyecek DNS kayıtları, güncelleme, aylık bakım, markaya teslim şablonu). Şifre içermez.
+- Alan adı yenileme: 27 Kasım 2027.
 - Shopier bağlandı: satın alma düğmeleri https://www.shopier.com/gulayalu/50956937 ürün sayfasına gider
   (ürün: "AI POWER ACADEMY ERİŞİM + SINIRSIZ KURUCU MENTÖRLÜĞÜ", 20.000 TL). İletişim formu istenmiyor.
 - Bekleyen: Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
