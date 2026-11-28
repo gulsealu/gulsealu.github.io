@@ -85,7 +85,7 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Orijinal iPhone fotoğrafları (HEIC) ve `.claude/` klasörü `.gitignore` ile yayın dışında tutulur.
 
 ## Alan adı
-- Alan adı: **aipoweracademy.co** (Turhost, 27 Kasım 2026'da alındı, 1 yıllık, Whois gizliliği açık)
+- Alan adı: **aipoweracademy.co** (Turhost, 27 Kasım 2026'da alındı, bitiş 28.11.2027, Whois gizliliği açık)
 - Turhost DNS: 4 A kaydı (185.199.108/109/110/111.153) ve `www` CNAME → `gulsealu.github.io`
 - İsim sunucuları `dns1/dns2.turhost.com`. DNS yayıldı.
 - HTTPS açık (Let's Encrypt sertifikası, GitHub otomatik yeniler). http ve www adresleri https://aipoweracademy.co'ya yönlenir.
@@ -105,7 +105,8 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Tamamlandı ayrıca: Shopier bağlantısı, KVKK ve gizlilik sayfaları, SEO temeli ve Search Console.
 - Teslim tamamlandı (28 Kasım 2026): "aipoweracademy.co — Site Teslim Belgesi" Claude Yapıtlar'da duruyor
   (hesaplar, giderler, silinmeyecek DNS kayıtları, güncelleme, aylık bakım, markaya teslim şablonu). Şifre içermez.
-- Alan adı yenileme: 27 Kasım 2027.
+- Alan adı bitişi: 28 Kasım 2027. Turhost'ta otomatik yenileme YOK; 28 Ekim 2027 civarı elle yenilenmeli
+  (Turhost → Alan Adları → aipoweracademy.co → Yenile). Yenileme bedeli: 1.825,20 TL / yıl (Kasım 2026).
 - Shopier bağlandı: satın alma düğmeleri https://www.shopier.com/gulayalu/50956937 ürün sayfasına gider
   (ürün: "AI POWER ACADEMY ERİŞİM + SINIRSIZ KURUCU MENTÖRLÜĞÜ", 20.000 TL). İletişim formu istenmiyor.
 - Bekleyen: Skool'daki AI Influencer kapağında "INLFLUENCER" yazım hatası.
