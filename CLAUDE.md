@@ -99,8 +99,10 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - aipoweracademy.co artık `aipoweracademy-yonlendirme` deposunun GitHub Pages alan adı.
 
 ## E-posta
-- Adres: **gulay@aipoweracademy.co** (site gulayalupower.com'a taşındı ama e-posta şimdilik eski alan adında kalıyor;
-  aipoweracademy.co yenilenmeyecekse 28 Kasım 2027'den önce yeni e-postaya geçilmeli) (iCloud+ Özel E-posta Alanı, "Yalnızca Siz", Gülay'ın iCloud+ planına dahil)
+- **Sitede e-posta adresi YOK** (2 Aralık 2026, Gülay'ın kararı: "aipoweracademy.co hiçbir yerde görünmesin"). İletişim sadece WhatsApp;
+  KVKK başvurusu da WhatsApp'tan. Yeni e-posta açılırsa sitede iletişim, alt bilgi, KVKK, gizlilik ve JSON-LD'ye eklenebilir.
+- Gülay'ın kullandığı adres hâlâ **gulay@aipoweracademy.co** (sitede gösterilmez). aipoweracademy.co yenilenmeyecekse
+  28 Kasım 2027'den önce yeni e-postaya geçilmeli. (iCloud+ Özel E-posta Alanı, "Yalnızca Siz", Gülay'ın iCloud+ planına dahil)
 - Mailler iPhone/Mac'teki Mail uygulamasına gelir. Ayar: icloud.com → iCloud+ Özellikleri → Özel E-posta Alanı.
 - Turhost DNS'teki e-posta kayıtları (değiştirme, silme):
   - MX @ → `mx01.mail.icloud.com.` ve `mx02.mail.icloud.com.` (öncelik 10)
@@ -141,8 +143,8 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Sitede çerez veya takip aracı (Analytics, Pixel) yok. Eklenirse gizlilik sayfası ve çerez onayı güncellenmeli.
 
 ## Ziyaretçi sayacı (2 Aralık 2026)
-- **GoatCounter** (ücretsiz, çerezsiz, çerez onayı gerekmez). Rapor ekranı: https://aipoweracademy.goatcounter.com
-- Kod, her sayfada `</body>` öncesinde tek satır: `<script data-goatcounter="https://aipoweracademy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>`
+- **GoatCounter** (ücretsiz, çerezsiz, çerez onayı gerekmez). Rapor ekranı: https://gulayalupower.goatcounter.com
+- Kod, her sayfada `</body>` öncesinde tek satır: `<script data-goatcounter="https://gulayalupower.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>`
 - Yeni sayfa eklenirse bu satırı ona da ekle. Gizlilik sayfasının 3. bölümünde GoatCounter notu var.
 
 ## Kurallar
