@@ -99,7 +99,8 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - aipoweracademy.co artık `aipoweracademy-yonlendirme` deposunun GitHub Pages alan adı.
 
 ## E-posta
-- Adres: **gulay@aipoweracademy.co** (iCloud+ Özel E-posta Alanı, "Yalnızca Siz", Gülay'ın iCloud+ planına dahil)
+- Adres: **gulay@aipoweracademy.co** (site gulayalupower.com'a taşındı ama e-posta şimdilik eski alan adında kalıyor;
+  aipoweracademy.co yenilenmeyecekse 28 Kasım 2027'den önce yeni e-postaya geçilmeli) (iCloud+ Özel E-posta Alanı, "Yalnızca Siz", Gülay'ın iCloud+ planına dahil)
 - Mailler iPhone/Mac'teki Mail uygulamasına gelir. Ayar: icloud.com → iCloud+ Özellikleri → Özel E-posta Alanı.
 - Turhost DNS'teki e-posta kayıtları (değiştirme, silme):
   - MX @ → `mx01.mail.icloud.com.` ve `mx02.mail.icloud.com.` (öncelik 10)
@@ -123,7 +124,10 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - `og-image.jpg` (1200x630, paylaşım önizlemesi), `favicon.svg` ve `apple-touch-icon.png` (site simgesi).
 - index.html'de JSON-LD yapılandırılmış bilgi (WebSite, Person: Gülay Alu, EducationalOrganization: AI Power Academy).
 - `sitemap.xml` ve `robots.txt` var. Yeni sayfa eklenirse sitemap.xml'e de ekle ve `lastmod` tarihini güncelle.
-- Google Search Console: "aipoweracademy.co" alan adı mülkü doğrulandı (28 Kasım 2026), site haritası gönderildi,
+- Google Search Console (yeni): "gulayalupower.com" alan adı mülkü, Gülay'ın kendi adına olan Google hesabında (2 Aralık 2026).
+  Turhost'ta gulayalupower.com için `google-site-verification=Qduk9...` TXT kaydıyla doğrulandı; bu kaydı SİLME.
+  Site haritası gönderildi (ilk denemede "Getirilemedi", Google kendisi tekrar dener), ana sayfa için dizine ekleme istendi.
+- Eski kayıt: "aipoweracademy.co" alan adı mülkü doğrulandı (28 Kasım 2026), site haritası gönderildi,
   ana sayfa için dizine ekleme istendi. Doğrulama Turhost'taki `google-site-verification=...` TXT kaydıyla yapılır; bu kaydı SİLME.
 - SEO'da sonraki adımlar: birkaç hafta sonra Search Console'da hangi aramalarla bulunduğuna bak; Google İşletme profili;
   Instagram/YouTube profillerine site linkini ekle.
