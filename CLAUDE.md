@@ -126,6 +126,11 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Dijital ürün: eğitime erişim açıldıktan sonra **iade yoktur**. Bu bilgi SSS'de, alt bilgide ve gizlilik sayfasında yazar.
 - Sitede çerez veya takip aracı (Analytics, Pixel) yok. Eklenirse gizlilik sayfası ve çerez onayı güncellenmeli.
 
+## Ziyaretçi sayacı (2 Aralık 2026)
+- **GoatCounter** (ücretsiz, çerezsiz, çerez onayı gerekmez). Rapor ekranı: https://aipoweracademy.goatcounter.com
+- Kod, her sayfada `</body>` öncesinde tek satır: `<script data-goatcounter="https://aipoweracademy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>`
+- Yeni sayfa eklenirse bu satırı ona da ekle. Gizlilik sayfasının 3. bölümünde GoatCounter notu var.
+
 ## Kurallar
 - Öğrenci sonuçları için gerçek isim ya da kazanç rakamı uydurma.
 - Ek kütüphane ya da kurulum gerektiren araç ekleme; site düz HTML, CSS ve JS olarak kalsın.
