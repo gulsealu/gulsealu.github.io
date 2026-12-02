@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aipoweracademy.co/sitemap.xml
+Sitemap: https://gulayalupower.com/sitemap.xml
