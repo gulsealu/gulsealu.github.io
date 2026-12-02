@@ -75,7 +75,9 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Kazanç içeren bölümün altında "kazanç kişiden kişiye değişir" notu her zaman kalır.
 
 ## Yayın
-- Canlı site: https://aipoweracademy.co (GitHub Pages, ücretsiz; eski adres gulsealu.github.io buraya yönlenir)
+- Canlı site: https://gulayalupower.com (GitHub Pages, ücretsiz; 2 Aralık 2026'da aipoweracademy.co'dan taşındı)
+- Eski adres aipoweracademy.co, ayrı bir depodan yönlendirilir: https://github.com/gulsealu/aipoweracademy-yonlendirme
+  (gelen herkesi aynı sayfanın gulayalupower.com adresine gönderir). Eski alan adı yenilenmezse bu depo silinebilir.
 - GitHub deposu: https://github.com/gulsealu/gulsealu.github.io (herkese açık)
 - GitHub aracı: `~/.local/bin/gh` (gulsealu hesabına bağlı)
 - Güncellemeyi yayına almak: değişiklikleri kaydet (`git add -A && git commit`), sonra `git push`.
@@ -85,11 +87,16 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Orijinal iPhone fotoğrafları (HEIC) ve `.claude/` klasörü `.gitignore` ile yayın dışında tutulur.
 
 ## Alan adı
+- **Yeni ana alan adı: gulayalupower.com** (Turhost, 2 Aralık 2026'da alındı, bitiş 2 Aralık 2027). İsim sunucuları `dns1/dns2.turhost.com`,
+  DNS: 4 A kaydı (185.199.108/109/110/111.153) ve `www` CNAME → `gulsealu.github.io`. HTTPS açık. Depodaki `CNAME` dosyası: gulayalupower.com.
+  Turhost'un hazır `mail`, `ftp` CNAME ve MX kayıtları henüz duruyor (e-posta kurulurken MX değişecek).
+
+### Eski alan adı (yönlendirme)
 - Alan adı: **aipoweracademy.co** (Turhost, 27 Kasım 2026'da alındı, bitiş 28.11.2027, Whois gizliliği açık)
 - Turhost DNS: 4 A kaydı (185.199.108/109/110/111.153) ve `www` CNAME → `gulsealu.github.io`
 - İsim sunucuları `dns1/dns2.turhost.com`. DNS yayıldı.
 - HTTPS açık (Let's Encrypt sertifikası, GitHub otomatik yeniler). http ve www adresleri https://aipoweracademy.co'ya yönlenir.
-- GitHub Pages'te özel alan adı `aipoweracademy.co` olarak ayarlı (depodaki `CNAME` dosyası).
+- aipoweracademy.co artık `aipoweracademy-yonlendirme` deposunun GitHub Pages alan adı.
 
 ## E-posta
 - Adres: **gulay@aipoweracademy.co** (iCloud+ Özel E-posta Alanı, "Yalnızca Siz", Gülay'ın iCloud+ planına dahil)
