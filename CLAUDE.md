@@ -127,6 +127,9 @@ Her değişiklikte, ne kadar küçük olursa olsun, şunlara dikkat et:
 - Google Search Console (yeni): "gulayalupower.com" alan adı mülkü, Gülay'ın kendi adına olan Google hesabında (2 Aralık 2026).
   Turhost'ta gulayalupower.com için `google-site-verification=Qduk9...` TXT kaydıyla doğrulandı; bu kaydı SİLME.
   Site haritası gönderildi (ilk denemede "Getirilemedi", Google kendisi tekrar dener), ana sayfa için dizine ekleme istendi.
+- aipoweracademy.co aramalarda görünmesin istendi: 2 Aralık 2026'da aynı Google hesabında "https://aipoweracademy.co/" (URL ön eki) mülkü
+  eklendi ve tüm site için geçici kaldırma isteği gönderildi (yaklaşık 6 ay). Yönlendirme sayfalarında `noindex` ve yeni adrese `canonical` var,
+  bu yüzden süre dolunca da geri gelmemesi beklenir. Search Console hesabı: Gülay Alu adlı Google hesabı (aynı tarayıcıdaki ikinci hesap).
 - Eski kayıt: "aipoweracademy.co" alan adı mülkü doğrulandı (28 Kasım 2026), site haritası gönderildi,
   ana sayfa için dizine ekleme istendi. Doğrulama Turhost'taki `google-site-verification=...` TXT kaydıyla yapılır; bu kaydı SİLME.
 - SEO'da sonraki adımlar: birkaç hafta sonra Search Console'da hangi aramalarla bulunduğuna bak; Google İşletme profili;
